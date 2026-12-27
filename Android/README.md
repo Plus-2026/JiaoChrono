@@ -1,8 +1,13 @@
-# 饺子时间 JiaoChrono · Android 2.0.3
+<p align="center"><a href="../README.md"><img src="../media/icon.png" width="72" height="72" alt="饺子时间"></a></p>
+<h1 align="center">饺子时间 · Android 2.0.3</h1>
+<p align="center">随手记下待办，长按调整日程，按周回顾进度。</p>
+<p align="center"><a href="./JiaoChrono-2.0.3-Android.apk?raw=true"><img src="../media/android.svg" width="208" alt="下载 Android 2.0.3 APK"></a></p>
+<p align="center"><a href="../README.md">项目首页</a>　·　<a href="#安装与升级">安装与升级</a>　·　<a href="#提醒与后台运行">提醒权限</a>　·　<a href="#任务编辑与助手">编辑与助手</a>　·　<a href="../Windows/README.md">Windows 版</a></p>
 
-[下载 Android 安装包](./JiaoChrono-2.0.3-Android.apk?raw=true) · [Windows 版](../Windows/README.md) · [返回首页](../README.md)
+[![Android 三个界面，从左到右为当日清单、含夜班与旅行标签的周视图、深色模式下的每周复盘](../media/mobile.png)](../media/mobile.png)
+<p align="center"><sub>当日清单　·　周视图与每日状态　·　每周复盘（深色模式）</sub></p>
 
-在手机上管理固定日程、轮班状态、项目和弹性待办。日历和本地排程可离线使用，AI 助手按需配置。
+**[下载 Android 安装包](./JiaoChrono-2.0.3-Android.apk?raw=true)**　日历和本地排程可离线使用，AI 助手按需配置。截图均采用示例日程。
 
 **2.0.3 更新**　修复周视图中「旅行」「夜班」等状态的图标和文字被裁切的问题。状态标签随内容展开，长名称可以换行，横屏月历也能显示较长的自定义状态名。醒目提醒保留「确认」和「推迟」两个主要操作。
 
@@ -62,6 +67,13 @@ Get-FileHash -Algorithm SHA256 .\JiaoChrono-2.0.3-Android.apk
 - 长按手机桌面空白处添加小组件。在「设置 → 桌面」选择今日清单、下一项倒计时或迷你月历，调整透明度后保存。
 - 悬浮窗默认关闭。需要时在「设置 → 桌面」授权，返回应用后点「打开悬浮窗」。拖动标题栏移动，拖右下角缩放，点减号收起。关闭悬浮窗不影响提醒。
 - 长按应用图标或添加系统快捷设置开关，可打开快速输入。未启用 AI 时，文字直接存入弹性收件箱。
+
+## 任务编辑与助手
+
+[![Android 月历、展览筹备会的任务编辑器及饺子助手](../media/mobile-tools.png)](../media/mobile-tools.png)
+<p align="center"><sub>月历选日期　·　编辑任务与提醒　·　用自然语言创建安排</sub></p>
+
+例如，点月历中的 14 日，打开「展览筹备会」，就能把开会时间设为 09:00、提醒设为 08:50。连接模型后，也可以在右下角一次说清这两件事。
 
 ## AI 助手、记忆与复盘
 

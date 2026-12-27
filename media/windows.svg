@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="208" height="44" viewBox="0 0 208 44" role="img" aria-label="Download Windows 2.0.1 EXE">
+  <defs><linearGradient id="bg" x2="1" y2="0.8"><stop stop-color="#253052"/><stop offset="1" stop-color="#374572"/></linearGradient></defs>
+  <rect width="208" height="44" rx="11" fill="url(#bg)"/>
+  <path d="M23 13v12m-5-5 5 5 5-5m-13 5v4q0 2 2 2h12q2 0 2-2v-4" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <path d="M154 11v22" stroke="white" opacity=".32"/>
+  <g fill="white" font-family="Arial, Helvetica, sans-serif">
+    <text x="43" y="27" font-weight="bold" font-size="14">Windows</text>
+    <text x="112" y="27" font-size="13">2.0.1</text>
+    <text x="181" y="27" text-anchor="middle" font-weight="bold" font-size="12" letter-spacing="1">EXE</text>
+  </g>
+</svg>

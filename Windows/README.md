@@ -1,8 +1,13 @@
-# 饺子时间 JiaoChrono · Windows 2.0.1
+<p align="center"><a href="../README.md"><img src="../media/icon.png" width="72" height="72" alt="饺子时间"></a></p>
+<h1 align="center">饺子时间 · Windows 2.0.1</h1>
+<p align="center">用一周的时间轴安排工作，用全局快捷键随手记下待办。</p>
+<p align="center"><a href="./JiaoChrono-2.0.1-Setup-x64.exe?raw=true"><img src="../media/windows.svg" width="208" alt="下载 Windows 2.0.1 x64 安装程序"></a></p>
+<p align="center"><a href="../README.md">项目首页</a>　·　<a href="#下载与校验">下载与校验</a>　·　<a href="#桌面与提醒">桌面与提醒</a>　·　<a href="#快捷键">快捷键</a>　·　<a href="../Android/README.md">Android 版</a></p>
 
-[下载 Windows x64 安装程序](./JiaoChrono-2.0.1-Setup-x64.exe?raw=true) · [Android 版](../Android/README.md) · [返回首页](../README.md)
+[![Windows 深色周视图，七天的任务按实际起止时间排布](../media/windows-timeline.png)](../media/windows-timeline.png)
+<p align="center"><sub>深色周时间轴 · 横向看日期，纵向看时段，拖动彩色任务块即可调整时间。</sub></p>
 
-用日历管理会议、班次和个人计划，用弹性收件箱收集待办。关闭主窗口后，托盘程序继续负责提醒。通过全局快捷键可在其他应用中快速记下一项任务。日历和本地规划可以离线使用。
+**[下载 Windows x64 安装程序](./JiaoChrono-2.0.1-Setup-x64.exe?raw=true)**　日历和本地规划可以离线使用。关闭主窗口后，托盘程序继续负责提醒。截图均采用示例日程。
 
 **2.0.1 更新**　改进模型接口的 TLS 连接兼容性。测试失败时会区分地址解析、代理、证书、超时或接口返回的错误，方便判断下一步该检查什么。
 
@@ -35,6 +40,13 @@ Get-FileHash -Algorithm SHA256 .\JiaoChrono-2.0.1-Setup-x64.exe
 从 2.0.0 便携版切换时，安装版会读取同一 Windows 账户下的日历和设置，无需导入。若曾启用登录启动，首次打开安装版时会把原启动项迁移到安装版，卸载时清理对应的启动快捷方式。
 
 从 1.0.0 升级时，请先在托盘退出旧版。新版首次运行会在同一 Windows 账户下复制旧版日历、配置及已加密的密钥。之后两版各自保存。若旧版仍在托盘，再次启动会唤回旧窗口，请先退出旧版。
+
+## 月历与项目进度
+
+| 月历 | 项目与目标 |
+| :---: | :---: |
+| [![按日期查看会议、出行和轮班状态](../media/windows-month.png)](../media/windows-month.png) | [![项目卡片显示长期目标、截止日期和任务完成进度](../media/windows-projects.png)](../media/windows-projects.png) |
+| 查找有空的日期，查看当天的安排 | 查看每个项目的截止日和完成进度 |
 
 ## 日历与每日状态
 
@@ -74,6 +86,8 @@ Get-FileHash -Algorithm SHA256 .\JiaoChrono-2.0.1-Setup-x64.exe
 - 长任务可要求助手分段，例如“这周帮我分五次安排共 8 小时的文献阅读，周日休息，优先用上午”。单个弹性任务需要一段连续空闲时间。
 
 ## AI 助手、记忆与复盘
+
+[![饺子助手与当日清单并排显示](../media/windows-assistant.png)](../media/windows-assistant.png)
 
 进入「设置 → 模型」，选服务商、核对 API 地址，填写模型 ID 和 API Key，点击「测试连接」后保存。支持兼容 OpenAI Chat Completions 的非流式文本模型。地址可填到 /v1 或完整 /chat/completions。远程地址使用 HTTPS，本机回环地址可用 HTTP 和空密钥。更换地址后请重新填写密钥。
 
