@@ -1,0 +1,137 @@
+:root{font-family:Roboto,"Noto Sans SC",sans-serif;-webkit-tap-highlight-color:transparent;text-size-adjust:100%;--dock:66px}
+body{touch-action:manipulation;overscroll-behavior:none}
+body,main,#app{height:100vh;height:100dvh}
+#app{display:block}
+main{--g:16px}
+aside{position:fixed;inset:0 auto 0 0;z-index:4;width:min(320px,87vw);transform:translateX(-102%);visibility:hidden;transition:transform .2s,visibility .2s;gap:15px;padding:14px 18px;overscroll-behavior:contain}
+.scrim{position:fixed;inset:0;background:#14163255;z-index:3;display:none}
+.drawer .scrim{display:block}
+.drawer aside{visibility:visible;transform:none}
+.brand img{width:45px;height:45px}.brand small,.filters small{font-family:inherit}
+aside nav button,.filters button,.sideFoot button,.sideFoot button:first-child{height:43px}
+.sidecal{display:block}.sidecal .mini button{height:34px}.sidecal .ib{height:36px;width:36px}
+.utility{display:flex;gap:10px}.utility button{border-radius:12px;background:var(--paper);height:42px;flex:1;color:var(--violet);font-size:13px}
+header{display:block;flex:none;min-height:0;padding:6px var(--g) 10px}
+header .toprow{min-height:46px;gap:0}header .toprow .flex{gap:4px}
+.appLogo{width:34px;height:34px}.appLogo img{width:33px}
+.needsAccess{position:relative}.needsAccess:after{content:'';width:7px;height:7px;background:#ff8754;position:absolute;top:7px;right:6px;box-shadow:0 0 0 2px var(--paper);border-radius:50%}
+.settings input[type=range]{accent-color:var(--accent)}
+@supports not (background:color-mix(in srgb,red,white)){:root{--accentEnd:#8a73fe;--tint:#efedff}.entry{--light:var(--side)}.block,.tint{background:var(--soft);color:var(--ink)}.dark{--violet:#bcb5ff;--tint:#353349}}
+header .monthName{font-size:clamp(15px,4.6vw,21px);gap:2px;white-space:nowrap}header .monthName svg{display:block}
+.tools .ib{width:36px;height:41px}.tools svg{width:20px;height:20px}
+header .outline{padding:0 10px;font-size:13px;height:31px;border-radius:10px}
+header .switcher{margin-top:7px;gap:16px}.switcher .ib{height:38px;width:37px}
+header .segment{flex:1;border-radius:14px;max-width:430px}
+header .segment button{flex:1;font-size:15px;height:32px}
+.toprow h2{margin-left:6px}
+.body{padding-bottom:86px;overscroll-behavior:contain}
+.dock{height:var(--dock);border-top:1px solid var(--line);display:flex;justify-content:space-evenly;flex:none;background:var(--paper);z-index:2}
+.dock button{flex-direction:column;gap:3px;flex:1;color:var(--muted);font-weight:500;max-width:124px}
+.dock button.currentTab{color:var(--violet);font-weight:bold}
+.dock small{font-size:11px}
+.dock .quickAdd{align-self:center;background:linear-gradient(130deg,var(--accent),var(--accentEnd));color:white;max-width:49px;height:43px;border-radius:16px;box-shadow:0 4px 10px #6554e82e;margin:0 10px}
+.quickAdd small{display:none}
+.assistant:not(.opened){height:55px;width:55px;border-radius:20px;padding:0;right:16px;bottom:calc(var(--dock) + 15px);box-shadow:0 5px 16px #5334bc42,inset 0 0 0 1px #ffffff61}
+.assistant img{width:45px;height:45px}.assistant b,.assistant.opened,.drawer #assistant,body:has(#modal article) #assistant{display:none}
+.day{padding:12px var(--g) 0}.day>*{flex-shrink:0}
+.strip{gap:4px;padding-bottom:14px}.strip button{height:64px;border-radius:14px;gap:2px}
+.strip b{font-size:18px}.strip em{font:12px/1.4 inherit;font-family:inherit;font-size:12px}
+.dayTitle{padding:16px 0 12px}.dayTitle h1{font-size:21px;white-space:nowrap}.dayTitle .flex{column-gap:7px;row-gap:0;font-size:12px;flex-wrap:wrap}
+.dayTitle .lunar{font-size:11px}.dayTitle .now{display:none}
+.status.blank,.status .tint{padding:4px 10px;font-size:12px;min-height:32px;height:auto}
+.status{min-width:0;white-space:nowrap}
+.status .tint{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.4}
+.dayTitle{flex-wrap:wrap}.dayTitle .status{margin-inline-start:auto}
+/* The week row's action group is content-sized. Keep the date and add button intact. */
+.weeklist .weekday{flex:none}
+.weeklist section>.row>.flex{min-width:0;margin-inline-start:auto}
+.week .status:not(.blank){padding:0}
+.weeklist .status.blank{flex:none}
+.weekCols .status .tint,.weekCols .status.blank{padding-inline:5px;gap:4px}
+.monthGrid{height:auto;min-height:max(calc(100% - 31px),calc(var(--rows) * 87px));grid-template-rows:repeat(var(--rows),minmax(min-content,1fr))}
+.monthGrid .row{flex-wrap:wrap}
+.monthGrid .badge{max-width:100%;margin-inline-start:auto}
+.monthGrid .badge .tint{min-width:0;white-space:normal;overflow-wrap:anywhere;line-height:1.4}
+.empty{text-align:center;padding-bottom:clamp(16px,8vh,76px)}.empty img{width:min(64vw,260px);max-height:172px}
+.empty h3{margin:7px 0 15px;font-size:15px}.empty .outline{height:40px}
+.times{width:48px;padding-top:14px}.times b{font-size:14px}.times small{font-size:11px;overflow-wrap:anywhere}
+.line{margin-right:12px}.line i{width:8px;height:8px;left:-3px;top:21px}
+.task{padding-right:3px;margin-bottom:11px;border-radius:16px}
+.taskBody{padding:14px 2px 14px 12px;gap:10px;align-items:flex-start}
+.logo{width:34px;height:34px;border-radius:11px}.logo svg{width:19px}
+.info strong{font-size:15px;font-weight:600}.note{font-size:12px}.meta{font-size:11px;gap:4px}.meta svg:nth-of-type(2){margin-left:0}
+.check{width:38px;height:44px}.check svg{width:20px}
+.append{margin-left:61px;width:calc(100% - 61px)}
+.week,.month{padding:10px var(--g) 88px}.weeklist section{border-bottom:1px solid var(--line);padding:7px 0}
+.weeklist section>.row{margin-bottom:7px}.weekday{font-size:14px}.weekday b{font-size:20px;padding:3px 5px}.weekday small{color:var(--muted)}
+.mobileMonth{row-gap:5px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.mobileMonth button{flex-direction:column;height:clamp(49px,7.5vh,70px);gap:2px;border-radius:13px;min-width:0;line-height:1.4}
+.mobileMonth b{font-size:16px;font-weight:500}.mobileMonth small{font-size:10px;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;opacity:.82}
+.mobileMonth .stateDot{color:var(--c);font-weight:bold;opacity:1}.mobileMonth .selected small{color:white}
+.mobileMonth button>div{height:5px;display:flex;gap:3px}.mobileMonth i{height:4px;width:4px;border-radius:50%;background:var(--c)}
+.mobileMonth .selected i{background:white}.year{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.year .mini button{width:100%;font-size:11px;height:23px}.year .dow{font-size:10px}.yearHead{font-size:15px}
+.timeline{padding:0 10px 85px}.wideGrid{min-width:700px}.scales{position:sticky;left:0;background:var(--paper);z-index:2}
+.timeline .block .resize{height:10px;opacity:.8}.dragging{opacity:.55}.filterPill{background:var(--tint);color:var(--violet);padding:6px 12px;margin:0 auto 10px;align-self:flex-start}
+.shade{place-items:end center;backdrop-filter:blur(3px)}
+.shade article{width:min(100vw,580px);max-height:96vh;max-height:96dvh;border-radius:24px 24px 0 0;animation:raise .18s}
+@keyframes raise{from{transform:translateY(12px);opacity:.65}}
+.head,footer{padding:11px 16px}.head{min-height:56px}.head .ib{width:36px;height:36px;background:var(--soft);border-radius:50%}
+footer{gap:7px}.content{padding:15px 17px;overscroll-behavior:contain}.editor .content{padding-block:15px}
+.outline,.primary,.dt{padding:0 13px;min-height:40px;border-radius:11px}
+footer .primary{min-width:76px}.editor footer .outline{padding:0 10px}
+input,select,textarea{font-size:15px;min-height:43px}input[type=checkbox]{min-height:0;height:18px;width:18px;flex:none}input[type=color]{min-height:0}
+#extra .row{display:grid;grid-template-columns:auto 1fr 1fr;gap:7px}#extra select,#lead{padding:5px 6px;min-height:39px}
+#extra .segment button{min-width:41px;padding:0 6px;font-size:13px}
+.two{gap:10px;grid-template-columns:repeat(2,minmax(0,1fr))}.two .field{min-width:0}
+#schedule .two:not(.flexFields){display:flex;flex-direction:column;gap:9px}
+#schedule .two>.field{display:flex;align-items:center;gap:15px}
+#schedule .two>.field>span{min-width:56px;margin:0}
+#schedule .two .flex{flex:1}.dt{font-size:14px}
+#schedule .flex,.reminder{flex-wrap:wrap}.reminder>.flex{gap:5px}.reminder{row-gap:12px}
+.reminder .dt{font-size:13px}.editor .palette,.palette{padding:14px 0}
+.palette button i,.rainbow{width:clamp(19px,5.9vw,26px);height:clamp(19px,5.9vw,26px)}
+.editor .logos{grid-template-columns:repeat(8,minmax(0,1fr));padding:7px 5px;gap:4px}
+.editor .logos .ib{height:36px}.editor .logos svg{width:19px;height:19px}
+#pop:not(:empty){position:fixed;inset:0;background:#10143840;z-index:20;display:grid;place-items:center}
+#pop .popover{position:relative!important;top:auto!important;left:auto!important;max-width:calc(100vw - 18px);max-height:calc(100dvh - 20px);padding:12px;border-radius:20px}
+.menu button{height:42px}.menu{width:196px}
+.datePicker{width:min(96vw,416px)}.datePicker>.flex{gap:6px}
+.datePart{width:auto;flex:1;min-width:0}.datePart .mini button{height:34px}.datePart .ib{height:34px;width:31px}
+.clock{margin:0;padding-left:5px}.clock .flex{gap:2px}.numCol{width:38px;height:244px}.numCol button{height:36px;width:36px}
+.chooseFoot button{min-height:40px}.chooseFoot .primary{min-width:90px}.chooseMonth{gap:2px}
+.settings .segment{margin-bottom:14px;position:sticky;top:0;z-index:1}
+.settings .segment button{padding:0 2px;font-size:13px;white-space:nowrap;height:34px}
+.shade article.settings{height:min(700px,94dvh)}
+.settings .content{flex:1}
+.settings section{min-height:0}
+.settings .field{margin:13px 0}.tick{margin:17px 0}.settings .about{font-size:13px}
+.permit{display:flex;width:100%;height:43px;font-size:14px;border-bottom:1px solid var(--line);border-radius:0}.permit span{font-size:12px}
+.settings .content{padding-top:9px}.settings .hint{line-height:1.65}
+#testResult{overflow-wrap:anywhere}.stateGrid .flex .ib{width:30px}
+.match small{white-space:normal;max-width:35%;text-align:right}
+.chatBox{inset:0;height:100%;width:100%;border-radius:0;background:var(--paper);animation:raise .18s}
+.composer textarea{max-height:100px}.composer{flex:none}.composer .ib{width:39px;height:39px;padding:0}
+.chatBox .intro{padding-top:7vh}.intro button{height:auto;padding:9px 12px;white-space:normal}
+#toast{bottom:calc(var(--dock) + 24px);width:max-content;max-width:90vw;text-align:center;padding:12px 16px;overflow-wrap:anywhere}
+.workspace .feature,.settings .feature{margin:12px 0 20px}.feature{gap:12px;padding:16px;min-height:95px;flex-wrap:wrap}
+.feature .grow{min-width:140px}.feature h2{font-size:17px}.feature img{width:52px;height:52px}
+.feature p{font-size:12px;margin:3px 0}.feature .flex{width:100%}.feature .flex button{flex:1}
+.metrics{gap:6px}.metrics>div{font-size:12px;padding:11px 8px}.metrics b{font-size:16px}
+.projectDetail>div:last-child{min-width:84px;font-size:12px}.projectDetail h1{font-size:21px}
+.projectCard h2,.projectCard p{overflow-wrap:anywhere}
+.workItem{gap:3px;padding:4px 0}.workItem .taskBody{padding:9px 0}
+.workspace>.row:has(.segment){justify-content:center}.workspace .segment{width:100%}.workspace .segment button{flex:1}
+.exports{gap:8px}.exports .outline{font-size:13px;padding:0 6px}
+.printing .dock{display:none}
+@media(max-width:370px){
+ main{--g:11px}.toprow .tools .ib{width:31px}.appLogo img{width:30px}.appLogo{width:31px}
+ header .monthName svg{display:none}header .outline{padding:0 7px}
+ .content,.editor footer{padding-inline:12px}footer{gap:4px}.editor footer .outline{padding:0 7px}.editor footer .primary{min-width:54px}
+ .dayTitle h1{font-size:19px}.dayTitle .lunar{font-size:10px}.dayTitle .flex{gap:4px}
+ #extra .segment button{min-width:34px;padding:0 4px}#extra select{font-size:12px;padding:3px}
+ .clock .numCol,.clock .numCol button{width:30px}.datePart .ib{width:23px}.datePart .row{font-size:13px}
+ .settings .segment button{font-size:12px}
+}
+@media(min-width:650px){.shade{place-items:center}.shade article{border-radius:24px}.year{grid-template-columns:repeat(3,1fr)}.chatBox{inset:auto 16px 18px auto;max-width:415px;height:min(92vh,600px);border-radius:22px}.times{width:65px}.taskBody{padding:17px}.logos .ib{height:41px}}
+@media(min-width:840px){#app{display:grid;grid-template-columns:275px 1fr}aside{position:static;transform:none;visibility:visible;width:auto}.drawer .scrim,.appLogo,.dock{display:none}main{--g:26px}:root{--dock:0px}.year{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}.strip button{height:74px}}
+@media(max-height:460px){.shade article{max-height:100dvh}.head,footer{padding-block:6px}.head{min-height:44px}.settings section{min-height:170px}.chatBox .intro{padding-top:8px}.chatBox .intro img{width:58px}}
