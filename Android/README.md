@@ -1,13 +1,13 @@
 <p align="center"><a href="../README.md"><img src="../media/icon.png" width="72" height="72" alt="饺子时间"></a></p>
 <h1 align="center">饺子时间 · Android 2.0.3</h1>
 <p align="center">随手记下待办，长按调整日程，按周回顾进度。</p>
-<p align="center"><a href="./JiaoChrono-2.0.3-Android.apk?raw=true"><img src="../media/android.svg" width="208" alt="下载 Android 2.0.3 APK"></a></p>
-<p align="center"><a href="../README.md">项目首页</a>　·　<a href="#安装与升级">安装与升级</a>　·　<a href="#提醒与后台运行">提醒权限</a>　·　<a href="#任务编辑与助手">编辑与助手</a>　·　<a href="../Windows/README.md">Windows 版</a></p>
+<p align="center"><a href="https://github.com/Plus-2026/JiaoChrono/releases/download/android-v2.0.3/JiaoChrono-2.0.3-Android.apk"><img src="../media/android.svg" width="208" alt="下载 Android 2.0.3 APK"></a></p>
+<p align="center"><a href="../README.md">项目首页</a>　·　<a href="https://github.com/Plus-2026/JiaoChrono/releases/tag/android-v2.0.3">发行说明</a>　·　<a href="../source/README.md">源码与构建</a>　·　<a href="#安装与升级">安装与升级</a>　·　<a href="#提醒与后台运行">提醒权限</a>　·　<a href="#任务编辑与助手">编辑与助手</a>　·　<a href="../Windows/README.md">Windows 版</a></p>
 
 [![Android 三个界面，从左到右为当日清单、含夜班与旅行标签的周视图、深色模式下的每周复盘](../media/mobile.png)](../media/mobile.png)
 <p align="center"><sub>当日清单　·　周视图与每日状态　·　每周复盘（深色模式）</sub></p>
 
-**[下载 Android 安装包](./JiaoChrono-2.0.3-Android.apk?raw=true)**　日历和本地排程可离线使用，AI 助手按需配置。截图均采用示例日程。
+**[下载 Android 安装包](https://github.com/Plus-2026/JiaoChrono/releases/download/android-v2.0.3/JiaoChrono-2.0.3-Android.apk)**　日历和本地排程可离线使用，AI 助手按需配置。截图均采用示例日程。
 
 **2.0.3 更新**　修复周视图中「旅行」「夜班」等状态的图标和文字被裁切的问题。状态标签随内容展开，长名称可以换行，横屏月历也能显示较长的自定义状态名。醒目提醒保留「确认」和「推迟」两个主要操作。
 
@@ -21,7 +21,7 @@
 | 版本 | 2.0.3，版本代码 20003 |
 | 文件 SHA-256 | `93E9D9370F7A963649831787FDE0AE3FF3FAB0251B0E3184B680084CB809FB4B` |
 
-1. 下载 APK。若打开 GitHub 文件页，点 **Download raw file**。在手机文件管理器中找到下载的文件。
+1. 下载 APK。若从发行页下载，请在 **Assets** 中选择后缀为 .apk 的文件。在手机文件管理器中找到下载的文件。
 2. 首次安装时，按系统提示允许当前文件管理器或浏览器安装该应用。安装完成后可关闭该来源的安装权限。
 3. 已安装同一签名的 2.0.2 时，建议先导出 JSON 备份，再直接打开新 APK 进行更新。遇到签名冲突时请先核对安装来源，卸载或清除应用数据会移除本机日程。
 4. 首次打开后到「设置 → 提醒」检查权限，创建一个几分钟后触发的测试提醒。分别在应用前台和锁屏状态下试一次。

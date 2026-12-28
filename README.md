@@ -4,12 +4,12 @@
 <h1 align="center">饺子时间 · JiaoChrono</h1>
 <p align="center"><strong>把固定日程放进日历，让弹性待办找到合适的空档。</strong></p>
 <p align="center">
-  <a href="./Android/JiaoChrono-2.0.3-Android.apk?raw=true"><img src="./media/android.svg" width="208" alt="下载 Android 2.0.3 APK"></a>
+  <a href="https://github.com/Plus-2026/JiaoChrono/releases/download/android-v2.0.3/JiaoChrono-2.0.3-Android.apk"><img src="./media/android.svg" width="208" alt="下载 Android 2.0.3 APK"></a>
   &nbsp;
-  <a href="./Windows/JiaoChrono-2.0.1-Setup-x64.exe?raw=true"><img src="./media/windows.svg" width="208" alt="下载 Windows 2.0.1 EXE"></a>
+  <a href="https://github.com/Plus-2026/JiaoChrono/releases/download/windows-v2.0.1/JiaoChrono-2.0.1-Setup-x64.exe"><img src="./media/windows.svg" width="208" alt="下载 Windows 2.0.1 EXE"></a>
 </p>
 <p align="center">
-  <a href="./Android/README.md">安卓使用指南</a>　·　<a href="./Windows/README.md">Windows 使用指南</a>　·　<a href="#安装与迁移">安装与迁移</a>
+  <a href="./Android/README.md">安卓使用指南</a>　·　<a href="./Windows/README.md">Windows 使用指南</a>　·　<a href="#安装与迁移">安装与迁移</a>　·　<a href="https://github.com/Plus-2026/JiaoChrono/releases">发行记录</a>　·　<a href="./source/README.md">源码与构建</a>
 </p>
 
 ![饺子时间双端界面。左侧为 Windows 当日清单，右侧为 Android 月历，均展示 4 月 14 日的展览筹备安排。](./media/cover.png)
@@ -54,13 +54,13 @@
 
 | 平台 | 下载安装包 | 运行要求 | 说明与校验值 |
 | :--- | :--- | :--- | :--- |
-| Android | [2.0.3 · APK](./Android/JiaoChrono-2.0.3-Android.apk?raw=true) | Android 8.0 及以上 | [安装与升级](./Android/README.md#安装与升级) |
-| Windows | [2.0.1 · EXE](./Windows/JiaoChrono-2.0.1-Setup-x64.exe?raw=true) | Windows 10 / 11 x64、.NET Framework 4.8、WebView2 | [下载与校验](./Windows/README.md#下载与校验) |
+| Android | [2.0.3 · APK](https://github.com/Plus-2026/JiaoChrono/releases/download/android-v2.0.3/JiaoChrono-2.0.3-Android.apk) | Android 8.0 及以上 | [安装与升级](./Android/README.md#安装与升级) |
+| Windows | [2.0.1 · EXE](https://github.com/Plus-2026/JiaoChrono/releases/download/windows-v2.0.1/JiaoChrono-2.0.1-Setup-x64.exe) | Windows 10 / 11 x64、.NET Framework 4.8、WebView2 | [下载与校验](./Windows/README.md#下载与校验) |
 
-两个平台独立编号。若进入 GitHub 文件预览页，点 **Download raw file**。Windows 安装程序未附 Authenticode 数字签名，两个平台的使用指南均提供 SHA-256 校验值。
+两个平台独立编号。下载按钮直达 GitHub Releases 附件。查看 [Android 2.0.3 发行说明](https://github.com/Plus-2026/JiaoChrono/releases/tag/android-v2.0.3) 或 [Windows 2.0.1 发行说明](https://github.com/Plus-2026/JiaoChrono/releases/tag/windows-v2.0.1)。Windows 安装程序未附 Authenticode 数字签名，两个平台的使用指南均提供 SHA-256 校验值。
 
 **换设备时**，在原设备导出「完整日程 · JSON」，到新设备预览后合并。两端数据分别保存在本地，不会自动同步。密钥和个人偏好需要分别设置。
 
 ---
 
-本仓库提供安装包和使用指南。以上界面使用示例日程，点击图片可查看大图。[反馈问题](https://github.com/Plus-2026/JiaoChrono/issues)时，请注明平台、版本和复现步骤，并遮挡截图中的私人信息。
+本仓库提供安装包、使用指南和[两端共用及各自的源码](./source/)。自有代码暂未指定开源许可证，第三方组件保留各自声明。以上界面使用示例日程，点击图片可查看大图。[反馈问题](https://github.com/Plus-2026/JiaoChrono/issues)时，请注明平台、版本和复现步骤，并遮挡截图中的私人信息。

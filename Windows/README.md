@@ -1,13 +1,13 @@
 <p align="center"><a href="../README.md"><img src="../media/icon.png" width="72" height="72" alt="饺子时间"></a></p>
 <h1 align="center">饺子时间 · Windows 2.0.1</h1>
 <p align="center">用一周的时间轴安排工作，用全局快捷键随手记下待办。</p>
-<p align="center"><a href="./JiaoChrono-2.0.1-Setup-x64.exe?raw=true"><img src="../media/windows.svg" width="208" alt="下载 Windows 2.0.1 x64 安装程序"></a></p>
-<p align="center"><a href="../README.md">项目首页</a>　·　<a href="#下载与校验">下载与校验</a>　·　<a href="#桌面与提醒">桌面与提醒</a>　·　<a href="#快捷键">快捷键</a>　·　<a href="../Android/README.md">Android 版</a></p>
+<p align="center"><a href="https://github.com/Plus-2026/JiaoChrono/releases/download/windows-v2.0.1/JiaoChrono-2.0.1-Setup-x64.exe"><img src="../media/windows.svg" width="208" alt="下载 Windows 2.0.1 x64 安装程序"></a></p>
+<p align="center"><a href="../README.md">项目首页</a>　·　<a href="https://github.com/Plus-2026/JiaoChrono/releases/tag/windows-v2.0.1">发行说明</a>　·　<a href="../source/README.md">源码与构建</a>　·　<a href="#下载与校验">下载与校验</a>　·　<a href="#桌面与提醒">桌面与提醒</a>　·　<a href="#快捷键">快捷键</a>　·　<a href="../Android/README.md">Android 版</a></p>
 
 [![Windows 深色周视图，七天的任务按实际起止时间排布](../media/windows-timeline.png)](../media/windows-timeline.png)
 <p align="center"><sub>深色周时间轴 · 横向看日期，纵向看时段，拖动彩色任务块即可调整时间。</sub></p>
 
-**[下载 Windows x64 安装程序](./JiaoChrono-2.0.1-Setup-x64.exe?raw=true)**　日历和本地规划可以离线使用。关闭主窗口后，托盘程序继续负责提醒。截图均采用示例日程。
+**[下载 Windows x64 安装程序](https://github.com/Plus-2026/JiaoChrono/releases/download/windows-v2.0.1/JiaoChrono-2.0.1-Setup-x64.exe)**　日历和本地规划可以离线使用。关闭主窗口后，托盘程序继续负责提醒。截图均采用示例日程。
 
 **2.0.1 更新**　改进模型接口的 TLS 连接兼容性。测试失败时会区分地址解析、代理、证书、超时或接口返回的错误，方便判断下一步该检查什么。
 
@@ -21,7 +21,7 @@
 | 安装方式 | 当前 Windows 用户安装，包含中文安装向导、修复和卸载功能 |
 | 文件 SHA-256 | `8CF355F061F95CC7BA421AA5BBBF2F38C381325906F7856C13FC925AAE69C2E6` |
 
-若 GitHub 打开文件页，请点 **Download raw file**。此 EXE 未附 Authenticode 数字签名，Windows 可能显示「未知发布者」。请确认文件来源，并在下载目录打开 PowerShell 核对文件。若校验值不匹配，请停止安装。
+若从发行页下载，请在 **Assets** 中选择后缀为 .exe 的安装程序。此 EXE 未附 Authenticode 数字签名，Windows 可能显示「未知发布者」。请确认文件来源，并在下载目录打开 PowerShell 核对文件。若校验值不匹配，请停止安装。
 
 ```powershell
 Get-FileHash -Algorithm SHA256 .\JiaoChrono-2.0.1-Setup-x64.exe
